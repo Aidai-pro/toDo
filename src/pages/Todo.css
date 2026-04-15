@@ -143,3 +143,89 @@
 .close-detail:hover {
   background: #c82333;
 }
+
+/* Добавь в конец файла */
+
+.todo-card {
+  background: white;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.todo-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.like-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 20px;
+  transition: all 0.2s;
+}
+
+.like-btn.liked {
+  color: #e74c3c;
+  background: #ffe8e6;
+}
+
+.favorite-btn {
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.favorite-btn.favorited {
+  color: #f39c12;
+  background: #fff3e0;
+}
+
+.rating-section {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.rating-input {
+  width: 70px;
+  padding: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.rating-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.rating-btn:hover {
+  background: #5a67d8;
+}
+
+.average-rating {
+  font-size: 14px;
+  color: #f39c12;
+  background: #fff3e0;
+  padding: 3px 8px;
+  border-radius: 15px;
+}
